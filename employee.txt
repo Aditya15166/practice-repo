@@ -1,0 +1,5 @@
+Hii this is vi file
+
+
+Second buffer
+
